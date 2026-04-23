@@ -1,0 +1,9 @@
+server:
+    port: 8761
+
+eureka:
+    client:
+        register-with-eureka: false
+        fetch-registry: false
+    server:
+      // since this is a eureka server itself, it doesn't need to  register anywhere else. so i disable client
